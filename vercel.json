@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://script.google.com/a/macros/mfu.ac.th/s/AKfycbzm_aCe7texM6ZfJspAIF6yrNCDZ41QZY1axJ5a6p0XyB6oq3hWKVv_DBNFembcjRwWCA/exec",
+      "permanent": true
+    }
+  ]
+}
